@@ -12,14 +12,19 @@ _WRITTEN = re.compile(r"\b(dh)[\s\-]?(\d{3})\b", re.I)
 def parse(transcript: str) -> dict:
     """Trả slot theo hợp đồng giong_noi (docs/CONTRACTS.md)."""
     out = {"order_id": None, "confidence": 0.0, "evidence": "", "ask_back": True}
-    m = _WRITTEN.search(transcript)
-    if m:
+    written_matches = list(_WRITTEN.finditer(transcript))
+    written_pos = written_matches[-1].start() if written_matches else -1
+
+    low = transcript.lower()
+    spoken_pos = low.rfind("đê hát")
+
+    if written_pos > spoken_pos:
+        m = written_matches[-1]
         out.update(order_id=f"DH-{m.group(2)}", confidence=0.95, evidence=m.group(0), ask_back=False)
         return out
-    low = transcript.lower()
-    pos = low.find("đê hát")
-    if pos >= 0:
-        tokens = re.findall(r"[^\s,.!?]+", low[pos + len("đê hát"):])
+
+    if spoken_pos >= 0:
+        tokens = re.findall(r"[^\s,.!?]+", low[spoken_pos + len("đê hát"):])
         digits: list[str] = []
         used: list[str] = []
         for tok in tokens:
@@ -34,6 +39,11 @@ def parse(transcript: str) -> dict:
             if len(digits) == 3:
                 break
         if len(digits) == 3:
-            span = transcript[pos:pos + len("đê hát ") + len(" ".join(used))]
+            span = transcript[spoken_pos:spoken_pos + len("đê hát ") + len(" ".join(used))]
             out.update(order_id="DH-" + "".join(digits), confidence=0.8, evidence=span, ask_back=False)
+            return out
+
+    if written_matches:
+        m = written_matches[-1]
+        out.update(order_id=f"DH-{m.group(2)}", confidence=0.95, evidence=m.group(0), ask_back=False)
     return out
