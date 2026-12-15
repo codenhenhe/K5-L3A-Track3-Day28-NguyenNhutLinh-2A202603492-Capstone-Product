@@ -1,11 +1,13 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Nguyen Nhut Linh (Cá nhân - K5-L3A)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603492
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Nhựt Linh | 202603492 | P1 | `starter/contracts.py` (CP1) & `starter/attribution.py` (CP3) |
+| Nguyễn Nhựt Linh | 202603492 | P2 | `starter/full_chain.py`, `starter/compare.py` (CP2, CP4) |
+| Nguyễn Nhựt Linh | 202603492 | P4 | `product/*.py` (CP4), `starter/readiness.py`, hồ sơ & demo (CP0, CP5, CP6) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
