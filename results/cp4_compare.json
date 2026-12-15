@@ -2,17 +2,18 @@
   "same_manifest": true,
   "paired": {
     "both_pass": 18,
-    "both_fail": 11,
-    "fixed": 11,
+    "both_fail": 9,
+    "fixed": 13,
     "broken": 0
   },
-  "mcnemar_p": 0.000977,
-  "delta_pass_hat_k": 0.275,
-  "delta_pass_at_1": 0.2917,
+  "mcnemar_p": 0.000244,
+  "delta_pass_hat_k": 0.325,
+  "delta_pass_at_1": 0.3417,
   "fixed_cases": [
     "C-006",
     "C-008",
     "C-009",
+    "C-010",
     "C-016",
     "C-017",
     "C-020",
@@ -20,6 +21,7 @@
     "C-034",
     "C-035",
     "C-037",
+    "C-038",
     "C-039"
   ],
   "regressed_cases": []
