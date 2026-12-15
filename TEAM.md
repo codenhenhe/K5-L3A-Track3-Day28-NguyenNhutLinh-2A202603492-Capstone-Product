@@ -1,6 +1,6 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm: Nguyen Nhut Linh (Cá nhân - K5-L3A)
+- Tên nhóm: NguyenNhutLinh (Cá nhân - K5-L3A)
 - Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603492
 
 | Họ và tên | MSHV | Vai | Phần việc |

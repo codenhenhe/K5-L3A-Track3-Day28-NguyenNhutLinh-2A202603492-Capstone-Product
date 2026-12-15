@@ -1,6 +1,6 @@
 # Báo cáo nhóm · Day 28 Track 3 · C-M3
 
-- **Tên nhóm / mã nhóm:** Nguyen Nhut Linh / `2A202603492`
+- **Tên nhóm / mã nhóm:** NguyenNhutLinh / `2A202603492`
 - **Lớp (L3/L4):** L3A
 - **Manifest (8 ký tự đầu của sha256):** `9dffe766`
 
