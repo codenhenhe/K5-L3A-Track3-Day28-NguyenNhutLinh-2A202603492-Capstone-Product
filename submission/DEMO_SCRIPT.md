@@ -30,4 +30,4 @@ python evaluate.py
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-https://youtu.be/placeholder-demo-d28 (thay bằng link video quay màn hình thực tế trước khi nộp)
+https://drive.google.com/file/d/1xbldOsLmySDQoZ_kpWydjPxTVo-v2aZz/view?usp=sharing
