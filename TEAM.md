@@ -5,9 +5,7 @@
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| Nguyễn Nhựt Linh | 202603492 | P1 | `starter/contracts.py` (CP1) & `starter/attribution.py` (CP3) |
-| Nguyễn Nhựt Linh | 202603492 | P2 | `starter/full_chain.py`, `starter/compare.py` (CP2, CP4) |
-| Nguyễn Nhựt Linh | 202603492 | P4 | `product/*.py` (CP4), `starter/readiness.py`, hồ sơ & demo (CP0, CP5, CP6) |
+| Nguyễn Nhựt Linh | 202603492 | P1–P5 | Toàn bộ `starter/*.py`, `product/*.py`, `submission/*` (cá nhân) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
